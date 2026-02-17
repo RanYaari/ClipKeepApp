@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2D907C392F44CA4A001F38F2 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D907C382F44CA4A001F38F2 /* Carbon.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2D907C272F44C7CD001F38F2 /* ClipKeep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClipKeep.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D907C382F44CA4A001F38F2 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +28,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2D907C392F44CA4A001F38F2 /* Carbon.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +39,7 @@
 			isa = PBXGroup;
 			children = (
 				2D907C292F44C7CD001F38F2 /* ClipKeep */,
+				2D907C372F44CA4A001F38F2 /* Frameworks */,
 				2D907C282F44C7CD001F38F2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,14 @@
 				2D907C272F44C7CD001F38F2 /* ClipKeep.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2D907C372F44CA4A001F38F2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2D907C382F44CA4A001F38F2 /* Carbon.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
